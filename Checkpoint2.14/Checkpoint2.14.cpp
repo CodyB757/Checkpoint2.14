@@ -14,6 +14,7 @@ int main()
 	char firstinitial;
 	char middleinitial; 
 	char lastinitial; 
+	string firstName;
 	cout << "Please enter the initial of your first name: ";
 	cin >> firstinitial;
 	cout << "Please enter the initial of your middle name: ";
@@ -21,4 +22,7 @@ int main()
 	cout << "Please enter the initial of your last name: "; 
 	cin >> lastinitial;
 	cout << "Your initials are: " << firstinitial << middleinitial << lastinitial << endl; 
+	cout << "Please enter your first name: ";
+	cin >> firstName; 
+	cout << "Your first name is : " << firstName; 
 }
